@@ -10,7 +10,8 @@ NB : whatever virtual midi cable app you use, be sure to start it before running
 
  System tray icon is gray when waiting for the first connexion.
  Choose "info" from the tray menu to see the listened IP address for client connexion.
-\n If the tray info is not available, run from shell window or the provided run scripts will display IP in the console window.
+
+ If the tray info is not available, run from shell window or the provided run scripts will display IP in the console window.
  Have fun  : when client connected tray icon is orange.
  Choose "close" to kill the server.
  
