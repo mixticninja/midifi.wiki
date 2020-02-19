@@ -1,17 +1,17 @@
-# Welcome to the midifi wiki!
+# # Welcome to the midifi wiki!
 
-## Install  : 
+## ## Install  : 
  You need java in system path. Unzip midifi.zip in a separate folder, you should have a midifi.jar extracted.
  Set permissions on the .jar file to executable if necessary.
 
-## Setup :
- Win10 : Execute the provided setup.bat file : it will allow the choice for a default (Loopmidi is one choice) virtual midi cable .exe file to launch before starting the server : you should setup the path to .exe file needed to launch before the start of the midifi server.
+## ## Setup :
+ Win10 : Execute the provided setup.bat ( or from command line : `java -jar ./midifi.jar setup` )  : it will allow the choice for a default (Loopmidi is one choice) virtual midi cable .exe  to launch before starting the server : you should setup the path to .exe file needed.
 
 NB : whatever virtual midi cable app you use,even if you don't setup to run automatically, be sure to start it before running the midifi.jar server.
 
 Server Port : the graphic setup also allow to change the server listening TCP port ( default is 4444), this change can be useful to accommodate with your firewall configuration.
 
-## Run :
+## ## Run :
  Find the midifi.jar and double-clic it to run the app, use the provided run scripts or run cmd : `java -jar midifi.jar`.
 
 System tray icon is gray when waiting for the first connection.
