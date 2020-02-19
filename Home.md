@@ -1,17 +1,21 @@
-# Welcome to the 7PadMidi wiki!
+# Welcome to the midifi wiki!
 
 ## Install  : 
- You need java in system path. Unzip 7PadMidi.zip in a separate folder, you should have a 7PadMidi.jar extracted.
+ You need java in system path. Unzip midifi.zip in a separate folder, you should have a midifi.jar extracted.
  Set permissions on the .jar file to executable if necessary.
+
+## Setup :
+ Win10 : Execute the provided setup.bat file : it will allow the choice for a default (Loopmidi is one choice) virtual midi cable .exe file to launch before starting the server : you should setup the path to .exe file needed to launch before the start of the midifi server.
+
+NB : whatever virtual midi cable app you use,even if you don't setup to run automatically, be sure to start it before running the midifi.jar server.
+
+Server Port : the graphic setup also allow to change the server listening TCP port ( default is 4444), this change can be useful to accommodate with your firewall configuration.
+
 ## Run :
- Find the 7PadMidi.jar and double-clic it to run the app, use the provided run scripts or run cmd : `java -jar 7PadMidi.jar`.
- Win10 : The provided .bat file will try launching the default (Loopmidi) virtual midi cable .exe file from current directory before starting the server : you should copy the .exe file in same directory as .bat or edit the .bat and change the path.
+ Find the midifi.jar and double-clic it to run the app, use the provided run scripts or run cmd : `java -jar midifi.jar`.
 
-NB : whatever virtual midi cable app you use, be sure to start it before running the 7PadMidi.jar server 
-
- System tray icon is gray when waiting for the first connexion.
- Choose "info" from the tray menu to see the listened IP address for client connexion.
-
+System tray icon is gray when waiting for the first connection.
+ Choose "info" from the tray menu to see the listened IP address for client connection.
  If the tray info is not available, run from shell window or the provided run scripts will display IP in the console window.
  Have fun  : when client connected tray icon is orange.
  Choose "close" to kill the server.
