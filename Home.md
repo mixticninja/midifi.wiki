@@ -19,4 +19,12 @@ System tray icon is gray when waiting for the first connection.
  If the tray info is not available, run from shell window or the provided run scripts will display IP in the console window.
  Have fun  : when client connected tray icon is orange.
  Choose "close" to kill the server.
+
+## ## Play :
+You can try my 2 android apps to play and control with it
+http://www.sevenpad-music-app.top
+https://sites.google.com/view/wimidi
+Have fun, music is our best friend !
+
+
  
